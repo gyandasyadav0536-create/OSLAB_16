@@ -2,7 +2,6 @@
 #include <unistd.h>
 #include <sys/wait.h>
 #include <cstdlib>
-
 using namespace std;
 
 int main()
